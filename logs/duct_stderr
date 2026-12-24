@@ -1,0 +1,86 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:17:02,028 [    INFO] Validating 54 files
+2026-12-24 14:17:11,158 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:11,461 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:11,651 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:11,862 [    INFO] [1/54] sub-BH597/sub-BH597_ses-20240906T215600_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:11,865 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:11,864 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:12,044 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:12,051 [    INFO] [2/54] sub-BH597/sub-BH597_ses-20240906T221000_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:12,243 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:12,309 [    INFO] [3/54] sub-BH597/sub-BH597_ses-20240907T011800_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:12,335 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:17:12,450 [    INFO] [4/54] sub-BH597/sub-BH597_ses-20240906T175300_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:12,465 [    INFO] [5/54] sub-BH597/sub-BH597_ses-20240906T204300_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:12,572 [    INFO] [6/54] sub-BH597/sub-BH597_ses-20240906T180500_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:12,885 [    INFO] [7/54] sub-BH597/sub-BH597_ses-20240906T170500_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:12,999 [    INFO] [8/54] sub-BH597/sub-BH597_ses-20240906T233800_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:13,644 [    INFO] [9/54] sub-BH597/sub-BH597_ses-20240906T181900_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:14,169 [    INFO] [10/54] sub-BH597/sub-BH597_ses-20240907T010500_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:14,312 [    INFO] [11/54] sub-BH597/sub-BH597_ses-20240906T214200_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:14,495 [    INFO] [12/54] sub-BH597/sub-BH597_ses-20240906T183600_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:14,665 [    INFO] [13/54] sub-BH597/sub-BH597_ses-20240906T172100_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:14,877 [    INFO] [14/54] sub-BH597/sub-BH597_ses-20240906T212000_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:15,038 [    INFO] [15/54] sub-BH597/sub-BH597_ses-20240906T231700_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:15,348 [    INFO] [16/54] sub-BH597/sub-BH597_ses-20240906T202900_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:16,133 [    INFO] [17/54] sub-BH597/sub-BH597_ses-20240907T002300_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:16,457 [    INFO] [18/54] sub-BH597/sub-BH597_ses-20240906T194600_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:16,670 [    INFO] [19/54] sub-BH597/sub-BH597_ses-20240906T185700_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:16,788 [    INFO] [20/54] sub-BH597/sub-BH597_ses-20240907T000000_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:16,833 [    INFO] [21/54] sub-BH597/sub-BH597_ses-20240906T230500_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:16,878 [    INFO] [22/54] sub-BH597/sub-BH597_ses-20240906T174200_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:17,321 [    INFO] [23/54] sub-BH597/sub-BH597_ses-20240906T200700_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:17,433 [    INFO] [24/54] sub-BH597/sub-BH597_ses-20240907T004400_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:18,243 [    INFO] [25/54] sub-BH597/sub-BH597_ses-20240906T205800_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:18,386 [    INFO] [26/54] sub-BH597/sub-BH597_ses-20240907T001100_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:18,919 [    INFO] [27/54] sub-BH597/sub-BH597_ses-20240906T193200_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:18,957 [    INFO] [28/54] sub-BH597/sub-BH597_ses-20240907T014000_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:18,992 [    INFO] [29/54] sub-BH597/sub-BH597_ses-20240906T223200_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:19,314 [    INFO] [30/54] sub-BH597/sub-BH597_ses-20240906T225300_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:19,503 [    INFO] [31/54] sub-BH585/sub-BH585_ses-20240913T192600_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:19,759 [    INFO] [32/54] sub-BH585/sub-BH585_ses-20240913T201400_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:20,532 [    INFO] [33/54] sub-BH585/sub-BH585_ses-20240913T214500_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:20,600 [    INFO] [34/54] sub-BH585/sub-BH585_ses-20240914T002000_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:21,097 [    INFO] [35/54] sub-BH585/sub-BH585_ses-20240913T170800_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:21,268 [    INFO] [36/54] sub-BH585/sub-BH585_ses-20240913T233700_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:21,498 [    INFO] [37/54] sub-BH585/sub-BH585_ses-20240913T164900_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:21,577 [    INFO] [38/54] sub-BH585/sub-BH585_ses-20240913T231600_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:21,719 [    INFO] [39/54] sub-BH585/sub-BH585_ses-20240913T222800_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:21,884 [    INFO] [40/54] sub-BH585/sub-BH585_ses-20240913T173100_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:22,653 [    INFO] [41/54] sub-BH585/sub-BH585_ses-20240914T003300_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:22,860 [    INFO] [42/54] sub-BH585/sub-BH585_ses-20240913T184300_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:23,284 [    INFO] [43/54] sub-BH585/sub-BH585_ses-20240913T213200_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:23,471 [    INFO] [44/54] sub-BH585/sub-BH585_ses-20240913T200000_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:23,667 [    INFO] [45/54] sub-BH585/sub-BH585_ses-20240913T181500_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:23,768 [    INFO] [46/54] sub-BH585/sub-BH585_ses-20240913T220700_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:23,827 [    INFO] [47/54] sub-BH585/sub-BH585_ses-20240913T182900_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:24,005 [    INFO] [48/54] sub-BH585/sub-BH585_ses-20240913T235900_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:24,618 [    INFO] [49/54] sub-BH585/sub-BH585_ses-20240913T163500_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:24,792 [    INFO] [50/54] sub-BH585/sub-BH585_ses-20240913T190400_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:25,094 [    INFO] [51/54] sub-BH585/sub-BH585_ses-20240913T211800_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:25,158 [    INFO] [52/54] sub-BH585/sub-BH585_ses-20240913T230200_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:25,526 [    INFO] [53/54] sub-BH585/sub-BH585_ses-20240913T224900_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:25,539 [    INFO] [54/54] sub-BH585/sub-BH585_ses-20240913T175400_ecephys+ogen.nwb: 2 issues
+2026-12-24 14:17:26,759 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 162
+By severity:
+  WARNING: 108
+  INFO: 54
+By validator:
+  nwbinspector: 108
+  dandi: 54
+By standard:
+  N/A: 108
+  DANDI-LAYOUT: 54
+2026-12-24 14:17:26,760 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.17.00Z-3851.log
+2026-12-24 14:17:27,413 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.17.27Z-17149.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
